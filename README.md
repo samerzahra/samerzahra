@@ -13,7 +13,7 @@ I'm an agricultural engineer (M.Sc. Crop Science, University of Bonn). My work c
 - **PhenoRob Cluster of Excellence, University of Bonn (2022):** Detected nutrient deficiency in barley from hyperspectral sensor data.
 - **HGoTECH GmbH, Bonn (2021–2022):** Statistical analysis of 10+ plant-physiological experiments (hydroponics, substrates, field plots) with Python and SPSS.
 
-**Currently:** Cloud Data Engineering training (Azure Data Factory, Databricks, Microsoft Fabric, AWS) and preparing for **DP-700 (Fabric Data Engineer Associate)**.
+**Currently:** Cloud Data Engineering training (Azure Data Factory, Databricks, Microsoft Fabric, AWS).
 
 ---
 
