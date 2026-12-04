@@ -37,7 +37,6 @@ I'm an agricultural engineer (M.Sc. Crop Science, University of Bonn). My work c
 | [Plantease](LINK_TO_PLANTEASE_REPO) | Image classification of corn plant diseases with a CNN, deployed as a Streamlit app | Python, TensorFlow/Keras, OpenCV, Streamlit |
 | [uav-fluorescence-drought-trial](https://github.com/samerzahra/uav-fluorescence-drought-trial) | UAV workflow for chlorophyll fluorescence in a drought trial *(in progress)* | Python, WebODM, Docker |
 | UAV NDVI workflow | Open-data pipeline from drone images to NDVI maps *(coming soon)* | WebODM, Python, QGIS |
-| [housing-eda](https://github.com/samerzahra/housing-eda) | Exploratory data analysis of a housing dataset | Python, pandas, Jupyter |
 
 ---
 
